@@ -1,0 +1,17 @@
+{
+  "name": "nasia-oidc-poc",
+  "version": "1.0.0",
+  "description": "NASIA OIDC Proof of Concept with NestJS, React, and Keycloak",
+  "scripts": {
+    "dev:infra": "docker-compose up -d",
+    "dev:backend": "cd backend && npm install && npm run start:dev",
+    "dev:frontend": "cd frontend && npm install && npm run dev",
+    "dev:all": "npm run dev:infra && echo 'Infrastructure started. Now run: npm run dev:backend (in one terminal) and npm run dev:frontend (in another terminal)'",
+    "stop": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "setup": "npm run dev:infra && echo 'Infrastructure ready. Configure Keycloak and then run npm run dev:backend and npm run dev:frontend'"
+  },
+  "keywords": ["oidc", "keycloak", "nestjs", "react", "vite", "docker"],
+  "author": "",
+  "license": "MIT"
+}
